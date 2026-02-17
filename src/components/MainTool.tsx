@@ -46,8 +46,8 @@ const MODELS = [
     name: "Gemini 2.5 Pro (Mayor Razonamiento)",
   },
   {
-    id: "gemini-flash-latest",
-    name: "Gemini flash lastest (Rápido - Más Reciente)",
+    id: "gemini-3-flash-preview",
+    name: "Gemini 3.0 flash (Rápido - Potente - Más Reciente)",
   },
   {
     id: "gemini-3-pro-preview",
@@ -96,7 +96,7 @@ const MainTool: React.FC = () => {
   });
 
   const defaultPrompt =
-    "Escribe un enunciado... \nEjemplo: Una universidad ofrece cursos impartidos por profesores. Los estudiantes se inscriben en cursos y obtienen una calificación. Cada curso pertenece a un departamento.";
+    "Escribe un enunciado... \nDescribe tu base de datos de manera general o especifica.";
 
   // --- INICIALIZACION MERMAID ---
   useEffect(() => {
